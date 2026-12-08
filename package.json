@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start-api": "node initiate && yarn workspace api start",
-    "start-frontend": "node initiate && yarn workspace frontend start",
-    "dev": "node initiate && npm-run-all --parallel start next"
+    "start-api": "node initiate && node initiate && yarn workspace api start",
+    "start-frontend": "node initiate && node initiate && yarn workspace frontend start",
+    "dev": "node initiate && node initiate && npm-run-all --parallel start next"
   },
   "author": "pshenmic <pshenmic@gmail.com>",
   "license": "ISC",
